@@ -8,7 +8,7 @@ RUN CGO_ENABLED=0 go build -ldflags="-s -w" -o gorge-mailer ./cmd/server
 
 FROM alpine:3.20
 RUN apk add --no-cache ca-certificates
-COPY --from=builder gorge-mailer /usr/local/bin/gorge-mailer
+COPY --from=builder /src/gorge-mailer /usr/local/bin/gorge-mailer
 
 EXPOSE 8110
 
