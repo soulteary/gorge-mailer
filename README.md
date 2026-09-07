@@ -1,3 +1,6 @@
+项目合并至 https://github.com/soulteary/gorge 
+---
+
 # gorge-mailer
 
 Gorge 平台中的独立邮件投递微服务，以 Go 实现，替代 Phorge PHP MetaMTA 适配层的邮件发送职责。
